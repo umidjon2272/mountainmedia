@@ -1,0 +1,328 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&family=Share+Tech+Mono&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Share Tech Mono";
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  line-height: 120%;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+
+
+
+body {
+  background-color: #fbfbfb;
+}
+
+.nav {
+  background-color: #ffffff;
+  padding: 11px 0;
+  border: 2px solid #242424;
+
+
+}
+
+.nav_box {
+  display: flex;
+  justify-content: center;
+  justify-content: space-between;
+
+}
+
+.nav_list {
+  display: flex;
+  list-style: none;
+  gap: 80px;
+  align-items: center;
+}
+
+.nav_list-link {
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  color: #242424;
+  border-bottom: solid 2px transparent;
+  transition: 0.5s;
+}
+
+.nav_list-link:hover {
+  border-bottom: solid #242424 2px;
+}
+
+.nav_right {
+  display: flex;
+  align-items: center;
+  list-style: none;
+
+
+}
+
+.nav_right-link {
+  text-decoration: none;
+  border: 2px solid#000000;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  color: #242424;
+  padding: 4px 4px 3px 4px;
+
+
+}
+
+.main {
+  background: url(../images/fon.png) no-repeat center/cover;
+  max-width: 1920px;
+  width: 100%;
+  height: 666px;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  margin-bottom: 66px;
+  display: flex;
+  justify-content: center;
+
+}
+
+.main_box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn {
+  margin-top: 66px;
+  padding: 16px 105px;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 100%;
+}
+
+.main-title {
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 120%;
+}
+
+.section-title {
+  display: flex;
+  justify-content: space-around;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+  width: 183px;
+  padding-right: 3px;
+  padding-left: 3px;
+}
+
+.section-title1 {
+  display: flex;
+  justify-content: space-around;
+  font-weight: 400;
+  font-size: 40px;
+  line-height: 100%;
+  width: 152px;
+
+}
+
+.section_about {
+  display: flex;
+  gap: 20px;
+  
+
+}
+
+.section_about_Cotolog {
+  display: flex;
+  gap: 20px;
+  margin-top: 80px;
+
+}
+
+.mountain-text {
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 120%;
+  color: #303030;
+  max-width: 451px;
+  font-weight: 400;
+  font-size: 20px;
+}
+
+.line__wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+  
+}
+.nav_mobile{
+  display: none;
+}
+
+.line {
+  border-bottom: 2px;
+  width: 186px;
+  height: 3px;
+  background: #000;
+  font-size: 16px;
+}
+
+.linee {
+  border-bottom: 2px;
+  width: 186px;
+  height: 3px;
+  background: #000;
+  font-size: 16px;
+  display: flex;
+  justify-content: start;
+  height: 2px;
+  background: #000;
+}
+
+.linee__wrap {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.img1 {
+  max-width: 639px;
+  max-height: 406px;
+}
+
+.img2 {
+  max-width: 545px;
+  max-height: 386px;
+}
+
+.Cotolog {
+  gap: 20px;
+  width: 545px;
+}
+
+.Cotolog-text {
+  max-width: 545px;
+}
+
+.cotolog_text1 {
+  max-width: 545px;
+}
+
+.cotolog_text {
+  width: 581px;
+}
+
+.btnn {
+  margin-top: 20px;
+}
+
+.footer_box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.line {
+  display: flex;
+  justify-content: start;
+  width: 176px;
+  height: 2px;
+  background: #000;
+}
+
+.footer_about {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.footer_about p {
+  width: 270px;
+}
+
+.footer_conract a {
+  font-family: "Share Tech Mono";
+  color: #000;
+}
+
+.footer_conract {
+  display: flex;
+  flex-direction: column;
+  row-gap: 15px;
+}
+
+.footer_gmail {
+  display: flex;
+  flex-direction: column;
+  row-gap: 20px;
+}
+
+.footer-div {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+
+}
+
+
+.footer {
+  margin-top: 140px;
+  border: 2px solid #242424;
+  height: 172px;
+  display: flex;
+  align-items: center;
+}
+
+.footer-title {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 90%;
+  color: #242424;
+  line-height: 120%;
+
+}
+
+.footer-text {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 100%;
+}
+
+.footer-text2 {
+  width: 165px;
+  height: 14px;
+}
+
+.nuqta {
+  width: 4px;
+  height: 4px;
+  background-color: #242424;
+
+}
+
+.footer__wrap {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+}

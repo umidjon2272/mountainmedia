@@ -1,0 +1,961 @@
+@media(max-width:1125px) {
+    .section_about {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    .section-title1 {
+        width: 247px;
+    }
+
+    .line {
+        display: none;
+    }
+
+    .footer_conract {
+        text-align: center;
+    }
+
+    .linee {
+        display: none;
+    }
+
+    .section_about_Cotolog {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        /* margin-top: 60px; */
+        /* margin-left: 80px; */
+
+    }
+
+    .section-title {
+        position: relative;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .section-title::after {
+        position: absolute;
+        content: '';
+        width: 100px;
+        height: 2px;
+        background: #000;
+        right: -60%;
+        top: 20px;
+    }
+
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 100px;
+        height: 2px;
+        background: #000;
+        left: -60%;
+        top: 20px;
+    }
+
+    .section-title1 {
+        position: relative;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .section-title1::after {
+        position: absolute;
+        content: '';
+        width: 100px;
+        height: 2px;
+        background: #000;
+        right: -60%;
+        top: 20px;
+    }
+
+    .section-title1::before {
+        position: absolute;
+        content: '';
+        width: 100px;
+        height: 2px;
+        background: #000;
+        left: -60%;
+        top: 20px;
+    }
+
+    .section-title1 {
+        width: 173px;
+    }
+
+
+
+
+    .Cotolog-text {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .footer {
+        height: fit-content;
+        padding: 10px;
+    }
+
+    .footer_box {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        row-gap: 20px;
+    }
+
+    .footer_about {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer_conract {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .nuqta {
+        opacity: 0;
+    }
+
+    .footer_gmail {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .line {
+        width: 100px;
+    }
+
+    .linee {
+        width: 100px;
+    }
+}
+
+@media(max-width:1000px) {
+    .main-title {
+        font-size: 70px;
+    }
+
+    .section_mountain {}
+
+    .section_about {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+
+}
+
+@media(max-width:900px) {
+
+    .main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 0;
+    }
+
+    .main_box {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        flex-direction: column;
+        /* margin-top: 140px; */
+    }
+
+    .nav_list-link {
+        font-size: 18px;
+    }
+
+    .nav_right-link {
+        border: 1px solid#000000;
+        font-size: 18px;
+    }
+
+    .nav_list-link:hover {
+        border-bottom: solid #242424 1px;
+    }
+
+    .nav_list {
+        gap: 70px;
+    }
+
+}
+
+@media(max-width:800px) {
+  
+}
+
+.footer {
+    margin-top: 75px;
+}
+
+@media(max-width:700px) {
+    .nav_list-link {
+        font-size: 17px;
+    }
+        .section_about_Cotolog {
+            margin-top: 30px;
+        }
+
+   
+
+
+
+    .main_box {
+        display: flex;
+        align-items: center;
+        justify-content: start;
+        flex-direction: column;
+        /* padding-top: 100px; */
+    }
+
+    .img1 {
+        max-width: 539px;
+        height: 282px;
+    }
+
+    .footer {
+        margin-bottom: 70px;
+        margin-top: 60px;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    /* .main_box {
+        padding-bottom: 140px;
+    } */
+
+
+    .line {
+        width: 140px;
+        background: #000;
+        border-bottom: 0.5px solid #000;
+    }
+
+    .linee {
+        width: 151px;
+        background: #000;
+        border-bottom: 0.5px solid #000;
+    }
+
+    .mountain-text {
+        font-size: 18px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .section-title1 {
+        font-size: 30px;
+    }
+
+    .Cotolog-text {
+        display: flex;
+        align-items: center;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .line__wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .linee__wrap {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .nav_box {
+        display: none;
+    }
+
+    .nav_mobile {
+        display: block;
+    }
+
+    .nav_mobile-link {
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        align-items: center;
+        font-weight: 400;
+        font-size: 18px;
+        line-height: 120%;
+        color: black;
+        gap: 5px;
+    }
+
+    .nav_mobile {
+        display: flex;
+        justify-content: space-between;
+        list-style: none;
+
+    }
+
+    .nav {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        padding: 10px 0;
+
+
+    }
+
+    .home {
+        width: 30px;
+    }
+
+    .cotolog_text1 {
+        max-width: 483px;
+    }
+
+    .img2 {
+        max-width: 433px;
+        height: 330px;
+    }
+
+    .btiin {
+        display: flex;
+        justify-content: center;
+    }
+
+    .btn {
+        padding: 14px 90px;
+        margin-top: 37px;
+    }
+
+    /* .main_box {
+        padding-bottom: 188px;
+    } */
+
+    .nav_list {
+        gap: 60px;
+    }
+
+    .nav {
+        border: 1.5px solid #242424;
+    }
+
+    .nav_right-link {
+        border: 1px solid#000000;
+        font-size: 17px;
+    }
+
+    .nav_list-link:hover {
+        border-bottom: solid #242424 1px;
+    }
+
+
+}
+
+@media(max-width:600px) {
+    .nav_list-link {
+        font-size: 15px;
+    }
+    .footer{
+        margin-top: 30px;
+    }
+
+
+
+    .img2 {
+        height: 280px;
+    }
+
+    .btn {
+        padding: 12px 70px;
+        font-size: 18px;
+    }
+
+    .main {
+        height: 570px;
+    }
+
+
+    .logo_mobile {
+
+        height: 24px;
+    }
+
+    .nav_list {
+        gap: 50px;
+    }
+
+    .nav_right-link {
+        border: 1px solid#000000;
+        font-size: 14px;
+    }
+
+    .nav_list-link:hover {
+        border-bottom: solid #242424 1px;
+    }
+
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 100px;
+        height: 2px;
+        background: #000;
+        left: -54%;
+        top: 16px;
+    }
+
+    .section-title::after {
+        position: absolute;
+        content: '';
+        width: 100px;
+        height: 2px;
+        background: #000;
+        right: -54%;
+        top: 16px;
+    }
+}
+
+@media(max-width:550px) {
+    .section-title::after {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: -30%;
+        top: 50%;
+    }
+
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 40%;
+        left: -30%;
+        top: 50%;
+    }
+
+    .section-title1::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 50px;
+        left: -35%;
+        top: 50%;
+    }
+
+    .section-title1::after {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: -35%;
+        top: 50%;
+    }
+
+}
+
+@media(max-width:500px) {
+    .nav_list-link {
+        font-size: 14px;
+    }
+
+    .nav_mobile-link {
+        display: flex;
+        flex-direction: column;
+        text-decoration: none;
+        align-items: center;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 120%;
+        gap: 5px;
+    }
+
+    .main {
+        height: 500px;
+    }
+
+    .section-title1 {
+        max-width: 185px;
+    }
+
+    .mountain-text {
+        max-width: 455px;
+        text-align: center;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .line {
+        width: 146px;
+        background: #000;
+        border-bottom: 0.5px solid #000;
+    }
+
+    .linee {
+        width: 146px;
+        background: #000;
+        border-bottom: 0.5px solid #000;
+    }
+        .footer{
+        margin-top: 20px;
+    }
+
+
+    .mountain-text {
+        font-size: 16px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .section_about {
+        display: flex;
+        justify-content: center;
+    }
+
+    .img1 {
+        max-width: 489px;
+        max-height: 256px;
+    }
+
+    .img2 {
+        max-width: 433px;
+        max-height: 299px;
+        padding: 10px;
+    }
+
+    .cotolog_text {
+        max-width: 443px;
+        padding: 0 10px;
+    }
+
+    .section-title1 {
+        font-size: 35px;
+    }
+
+    .cotolog_text1 {
+        max-width: 443px;
+    }
+
+    .img2 {
+        max-width: 433px;
+        height: 299px;
+    }
+
+    .main {
+        max-width: 500px;
+        max-height: 550px;
+    }
+
+    .logo_mobile {
+
+        height: 23px;
+    }
+
+    .nav_list {
+        gap: 40px;
+    }
+
+    .nav_right-link {
+        border: 0.5px solid#000000;
+        font-size: 13px;
+    }
+
+    .nav_list-link:hover {
+        border-bottom: solid #242424 1px;
+    }
+
+    .btn {
+        padding: 8px 43px;
+        font-size: 14px;
+        margin-top: 25px;
+    }
+
+    /* .main_box {
+        padding-bottom: 189px;
+    } */
+
+
+
+
+
+    .section-title::after {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: -30%;
+        top: 50%;
+    }
+
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 40%;
+        left: -30%;
+        top: 50%;
+    }
+
+    .section-title1::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 50px;
+        left: -35%;
+        top: 50%;
+    }
+
+    .section-title1::after {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: -35%;
+        top: 50%;
+    }
+
+    .footer {
+        margin-top: 35px;
+    }
+
+
+
+}
+
+@media(max-width:450px) {
+
+
+
+    .section-title::after {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: -30%;
+        top: 50%;
+    }
+
+    .main {
+        height: 450px;
+    }
+
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 40%;
+        left: -30%;
+        top: 50%;
+    }
+
+    .section-title1::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 50px;
+        left: -35%;
+        top: 50%;
+    }
+
+    .section-title1::after {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: -35%;
+        top: 50%;
+    }
+
+}
+
+
+
+@media(max-width:400px) {
+    .nav_list-link {
+        font-size: 14px;
+    }
+
+    .footer {
+        margin-top: 30px;
+    }
+
+    .main {
+        height: 400px;
+    }
+
+
+
+    .mountain-text {
+        font-size: 16px;
+        text-align: center;
+        margin: 0 auto;
+        max-width: 330px;
+        width: 100%;
+    }
+
+    .section-title1 {
+        font-size: 30px;
+    }
+
+    .cotolog_text1 {
+        max-width: 483px;
+    }
+
+    .img2 {
+        max-width: 389px;
+        height: 241px;
+    }
+
+    .img1 {
+        max-width: 389px;
+        height: 202px;
+    }
+
+    .section-title::after {
+        position: absolute;
+        content: '';
+        width: 80px;
+        height: 2px;
+        background: #000;
+        right: -40%;
+        top: 18px;
+    }
+
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 50px;
+        left: -40%;
+        top: 18px;
+    }
+
+    .home {
+        width: 25px;
+    }
+
+    .section-title1::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 50px;
+        left: -40%;
+        top: 18px;
+    }
+
+    .section-title1::after {
+        position: absolute;
+        content: '';
+        width: 80px;
+        height: 2px;
+        background: #000;
+        right: -40%;
+        top: 18px;
+    }
+
+    .cotolog_text {
+        max-width: 389px;
+        padding: 0 10px;
+    }
+
+
+
+
+    .btn {
+        padding: 6px 28px;
+        font-size: 12px;
+
+
+    }
+
+    .main_box {
+        /* padding-bottom: 168px; */
+
+
+    }
+
+    .btn {
+        margin-top: 14px;
+    }
+
+
+    .btn {
+        font-size: 15px;
+    }
+
+    .logo_mobile {
+
+        height: 21px;
+    }
+
+    .nav_list {
+        gap: 20px;
+    }
+
+    .nav_right-link {
+        border: 0.5px solid#000000;
+        font-size: 12px;
+    }
+
+    .nav_list-link:hover {
+        border-bottom: solid #242424 0.5px;
+    }
+       .section_about_Cotolog {
+            margin-top: 20px;
+        }
+
+}
+
+
+
+@media(max-width:900px) {
+    .main-title {
+        font-size: 60px;
+    }
+
+}
+
+@media(max-width:800px) {
+    .main-title {
+        font-size: 50px;
+
+    }
+
+    .btn_btnn {
+        font-size: 18px;
+        padding: 14px 90px;
+
+
+    }
+    .footer{
+        margin-top: 20px;
+    }
+
+}
+
+@media(max-width:640px) {
+    .main {
+
+        background: url(../images/fon.png) no-repeat center/cover;
+        max-width: 640px;
+
+        display: flex;
+        align-items: flex-end;
+        /* padding-bottom: 66px; */
+
+    }
+
+}
+
+@media(max-width:600px) {
+    .mountain-text {
+        max-width: 400px;
+        text-align: center;
+        margin: 0 auto;
+    }
+}
+
+@media(max-width:600px) {
+    .main-title {
+        font-size: 40px;
+    }
+
+}
+
+@media(max-width:500px) {
+    .main-title {
+        font-size: 30px;
+    }
+
+}
+
+@media(max-width:400px) {
+    .main-title {
+        font-size: 20px;
+    }
+
+}
+
+@media(max-width:330px) {
+    .img1 {
+        max-width: 300px;
+        height: 156px;
+    }
+
+    .cotolog_text {
+        max-width: 300px;
+        padding: 0 10px;
+    }
+
+    .mountain-text {
+        max-width: 300px;
+        padding: 0 10px;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .img2 {
+        max-width: 300px;
+        max-height: 207px;
+    }
+}
+
+@media(max-width:350px) {
+    .section-title::before {
+        position: absolute;
+        content: '';
+        width: 70px;
+        height: 2px;
+        background: #000;
+        right: 50px;
+        left: -30%;
+        top: 18px;
+
+    }
+
+   
+    .main {
+        height: 350px;
+    }
+
+}
